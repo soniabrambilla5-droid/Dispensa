@@ -1,6 +1,5 @@
-DISPENSA 0.2 — INSTALLAZIONE
-1. Estrai questo ZIP. Carica i file contenuti nella cartella (index.html deve trovarsi nella root) in un nuovo repository GitHub.
-2. In Settings > Pages scegli Deploy from a branch, main e / (root), poi Save.
-3. Apri l'indirizzo GitHub Pages sul telefono. Dopo il primo caricamento, dal menu del browser seleziona Installa app / Aggiungi alla schermata Home.
-4. Apri Dispensa > ingranaggio > Importa backup. Seleziona il file personale JSON distribuito separatamente. Se hai già usato v0.1, importa invece un backup esportato dalla vecchia app.
-IMPORTANTE: non caricare il file personale JSON o i PDF su GitHub. I dati sono locali per browser/dispositivo. Per trasferirli: esporta backup, poi importa sull'altro dispositivo (sostituisce lo stato locale). Nessuna sincronizzazione cloud automatica.
+DISPENSA 0.3.1 — AGGIORNAMENTO
+Prima di aggiornare: in Dispensa > Impostazioni esporta un backup.
+Estrai questo ZIP e carica tutti i file nella root del repository Dispensa già esistente. Commit changes. Attendi GitHub Pages; riapri e aggiorna l'app.
+Il pacchetto non contiene i dati personali. Dal menu Menu, carica il file piano personale JSON (distribuito separatamente come ZIP da estrarre). Non usare Importa backup per il piano: il pulsante nel Menu integra il piano senza sostituire prodotti, scorte, storico o menu.
+Le ricette e le alternative si riferiscono al PDF di novembre. Ingredienti e OCR sono bozze da verificare; il file originale resta il riferimento per quantità e accompagnamenti. Nessuna sincronizzazione cloud.
